@@ -1,4 +1,5 @@
 ﻿using System.Drawing;
+using System.Text;
 
 namespace Assignment_3_c_
 {
@@ -31,6 +32,22 @@ namespace Assignment_3_c_
 
             //Console.WriteLine(ReferenceEquals(x, y));
 
+
+
+
+
+            #endregion
+
+            #region Q3
+            //            Create a StringBuilder, Append() the text "Book List", then Append() " - Updated" onto the same
+            //            object.Print the final result.
+
+            StringBuilder sb = new StringBuilder();
+
+            sb.Append("Book List");
+            sb.Append(" - Updated");
+
+            Console.WriteLine(sb);
 
 
 
