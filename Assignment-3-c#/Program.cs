@@ -42,18 +42,44 @@ namespace Assignment_3_c_
             //            Create a StringBuilder, Append() the text "Book List", then Append() " - Updated" onto the same
             //            object.Print the final result.
 
-            StringBuilder sb = new StringBuilder();
+            //StringBuilder sb = new StringBuilder();
 
-            sb.Append("Book List");
-            sb.Append(" - Updated");
+            //sb.Append("Book List");
+            //sb.Append(" - Updated");
 
-            Console.WriteLine(sb);
+            //Console.WriteLine(sb);
 
 
 
 
             #endregion
 
+            #region Q4
+
+            //StringBuilder sb = new StringBuilder();
+
+            //sb.Append("Book List");
+            //sb.Append(" - Updated");
+
+            //sb.Replace("Book List", "Library");
+
+            //Console.WriteLine(sb);
+
+
+
+
+            #endregion
+
+
+            #region Q5
+
+            string title = "Clean Code";
+            int pages = 464;
+
+            string result = "Book: " + title + ", Pages: " + pages;
+
+            Console.WriteLine(result);
+            #endregion
 
         }
     }
