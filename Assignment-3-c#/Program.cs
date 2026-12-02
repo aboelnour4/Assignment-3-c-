@@ -73,12 +73,22 @@ namespace Assignment_3_c_
 
             #region Q5
 
-            string title = "Clean Code";
-            int pages = 464;
+            //string title = "Clean Code";
+            //int pages = 464;
 
-            string result = "Book: " + title + ", Pages: " + pages;
+            //string result = "Book: " + title + ", Pages: " + pages;
 
-            Console.WriteLine(result);
+            //Console.WriteLine(result);
+            #endregion
+
+
+            #region Q6
+            //string title = "Clean Code";
+            //int pages = 464;
+
+            //string result = $"Book: {title}, Pages: {pages}";
+
+            //Console.WriteLine(result);
             #endregion
 
         }
