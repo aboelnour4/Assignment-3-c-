@@ -3,8 +3,10 @@
     internal class Program
     {
         static void Main(string[] args)
-
         {
+
+
+
             #region Q1
 
             string title = "clean code";
@@ -14,21 +16,6 @@
             Console.WriteLine(title);
             Console.WriteLine(upperTitle);
             #endregion
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
         }
